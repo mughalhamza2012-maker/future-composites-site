@@ -482,3 +482,6 @@ a{color:var(--blue-ink)}
 /* Form */
 .qf{background:#fff!important}
 .qf input,.qf select,.qf textarea{background:var(--tint-2)!important}
+
+/* Logo: transparent PNG straight on the page, no white box */
+.site-logo img{background:transparent!important;padding:0!important;border-radius:0!important;height:2.625rem!important;width:auto}
