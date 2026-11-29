@@ -389,3 +389,4 @@ p,li,blockquote{text-wrap:pretty;overflow-wrap:break-word}
 .fc-section>p{max-inline-size:65ch!important}
 .fc-cards h3 a{text-decoration:none}
 .fc-cards h3 a:hover{text-decoration:underline;text-underline-offset:.2em}
+.wp-block-group.alignfull.fc-section>p{margin-left:max(0px,calc((100% - var(--wrap)) / 2))!important;margin-right:auto!important}
