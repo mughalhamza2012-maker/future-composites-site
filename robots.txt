@@ -1,8 +1,5 @@
 User-agent: *
 Disallow: /demo/
-Disallow: /v2/
-Disallow: /v3/
-Disallow: /v4/
 Disallow: /home.html
 Disallow: /thanks.html
 Sitemap: https://www.future-composites.com/sitemap.xml
